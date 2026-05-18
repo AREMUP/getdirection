@@ -1,0 +1,30 @@
+[
+  {
+    "content": "Phase 1: Plan + Setup (POC skipped — no external integrations)",
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2A: Get design guidelines via design_agent",
+    "status": "in_progress"
+  },
+  {
+    "content": "Phase 2B: Backend — Models, endpoints, seed data (leads, universities, reviews, destinations, visa checklists)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2C: Frontend — Landing page with all 9 sections (Navbar, Hero, Course Finder, MBBS Focus, Destinations, Visa Checklist, Services, Reviews, Footer + CTAs)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2D: Admin leads page (/admin/leads)",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2E: All user stories covered + end-to-end testing via testing_agent_v3",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 3: Fix bugs and polish based on testing results",
+    "status": "pending"
+  }
+]
