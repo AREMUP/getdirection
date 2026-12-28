@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><style>html{font-family:'Google Sans Text Numerals','Google Sans Flex','Google Sans',sans-serif}button,input,select,textarea{font-family:inherit}</style></head><!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Get Direction — Redirecting…</title>
+        <script>
+            (function () {
+                var l = window.location;
+                var path = l.pathname || "/";
+                var base = "";
+                var rest = path;
+                if (path === "/getdirection" || path.indexOf("/getdirection/") === 0) {
+                    base = "/getdirection";
+                    rest = path.slice("/getdirection".length) || "/";
+                }
+                var q = l.search ? "&q=" + encodeURIComponent(l.search.slice(1)) : "";
+                l.replace(
+                    l.protocol +
+                        "//" +
+                        l.host +
+                        base +
+                        "/?p=" +
+                        encodeURIComponent(rest) +
+                        q +
+                        l.hash
+                );
+            })();
+        </script>
+    </head>
+    <body></body>
+</html>
