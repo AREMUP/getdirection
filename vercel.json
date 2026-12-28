@@ -1,7 +1,10 @@
 {
-  "experimentalServices": {
-    "frontend": {
-      "entrypoint": "frontend"
-    }
-  }
+  "framework": null,
+  "installCommand": "echo 'Static bundle ready'",
+  "buildCommand": "echo 'Using prebuilt root index.html'",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/admin/leads", "destination": "/index.html" },
+    { "source": "/admin/:path*", "destination": "/index.html" }
+  ]
 }
